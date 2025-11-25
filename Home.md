@@ -1,7 +1,8 @@
-PROGRAMACION FUNCIONAL Y REACTIVA
-**Propósito de la actividad**
-* Reforzar el uso de funciones de orden superior.
-* Practicar cómo pasar funciones como argumentos dentro de otras funciones.
+Programación Funcional y Reactiva
+Objetivos:
+
+Aplicar los conocimientos sobre funciones de orden superior.
+Enviar una función como parámetro.
 
 Descripción
 En este trabajo vamos a aplicar un método de integración numérica llamado Regla de Simpson 1/3, un procedimiento muy usado cuando queremos aproximar una integral definida sin resolverla simbólicamente.
