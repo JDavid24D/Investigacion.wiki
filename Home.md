@@ -15,8 +15,8 @@ Este método es útil en situaciones como:
 
 1. Implementación de Simpson 1/3
 def integracion(a: Double, b: Double, f: Double => Double): Double = {
-  val xMedio = (a + b) / 2.0
-  (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6.0
+  val xBarra = (a + b) / 2.0
+  (b - a) * (f(a) + 4 * f(xBarra) + f(b)) / 6.0
 }
 
 Significado de cada parámetro
@@ -29,21 +29,21 @@ La fórmula toma los valores de la función en el inicio, en el punto medio y en
 Para comparar el resultado obtenido con un valor teórico, se utiliza:
 
 def errorAprox(valorEsperado: Double, valorObtenido: Double): Double =
-  valorEsperado - valorObtenido
+  math.abs(valorEsperado - valorObtenido)
 
 Esto nos dice cuánto se aleja la aproximación del valor real.
 
 3. Funciones usadas en los ejemplos
 
-Se definieron funciones separadas para que el código sea más comprensible y modular:
+Funciones separadas para que el código sea más comprensible y modular:
 
-def f1(x: Double): Double = -x * x + 8 * x - 12
-def f2(x: Double): Double = 3 * x * x
-def f3(x: Double): Double = x + 2 * x * x - x * x * x + 5 * Math.pow(x, 4)
-def f4(x: Double): Double = (2 * x + 1) / (x * x + x)
-def f5(x: Double): Double = Math.exp(x)
-def f6(x: Double): Double = 1.0 / (x - 1)
-def f7(x: Double): Double = 1.0 / (1 + x * x)
+* def f1(x: Double): Double = -x * x + 8 * x - 12
+* def f2(x: Double): Double = 3 * x * x
+* def f3(x: Double): Double = x + 2 * x * x - x * x * x + 5 * Math.pow(x, 4)
+* def f4(x: Double): Double = (2 * x + 1) / (x * x + x)
+* def f5(x: Double): Double = Math.exp(x)
+* def f6(x: Double): Double = 1.0 / (x - 1)
+* def f7(x: Double): Double = 1.0 / (1 + x * x)
 
 4. Resultado de las Integrales con Simpson 1/3
 -Valor obtenido por la aproximación numérica
